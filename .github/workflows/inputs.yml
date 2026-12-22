@@ -6,6 +6,11 @@ on:
        description: Choose the enviornment type
        required: true
        default: dev
+       type: choice
+       options:
+          - dev
+          - staging
+          - production
        
 jobs:
   inputs-demo:
